@@ -4,6 +4,11 @@
       "source": "/connect",
       "destination": "happ://crypt5/fzvd4LJCzfnONf54wHOvFBQP13G43p6cnIzJahpryg50VUTko6qTu8jlxwUsMvr5nfPxlDaYgJCKtB46D28kdiB6HDVV3fhtnFy9UOrFfWiZcA0q/HSzLnd6vqhQnTiP+Gt4pytiPpygBHOLvB/pvXOKt6VCw+gaVwG+ic==tgK47pulyg1atj2rPldjeuzTdC4cdpKQ2rHJsU5WODEbztLP9qBcDjPd4kJIAY4wLmIOGZ66+HIhWLYHYdqZJkvhczEizra5fN5nQHBxiaA2e7Fc439XSTvADEstD+QDfKxUWWNZOPwnGNsJKWLVZfXGOEPsCRovKlcZWtQM7Q/ocP2YB/4vVjqt5V1tcjQaBaK7LM/AqEPfziok7FZeqpmP0sAXwbCZqAR/bJsbEdB7hyk95Papt52f6Rkb0fUeXW8kkh7s7bcRDnb8pT5jCiwj6JsKyr2aFZsvnNA5F+KulyiDqfV1UiAvCoqgNgvT9/h74GG9qPQZTMrXJaw36qFykjxbKyNliVCsvgTWeeYp5ht/CdYoPiM0PYWaV6pPkZO5MiNrSc8Q9zetPmh/9nxHpg8HnYjx7Ce95ZCbZxhijbqA+5esGI5LMTFzGY1aBFlEQlwtvwhxECgIRzAOs8k/0JoSgQv/ssBNeOD9xCeggyudt2xuEyBLWcMQIQXHZHOgJIWfOO5YTRh3U89wCnu4Nn4tGJn2uIrli5+7XZ4SV9ztTqm4AuGKLuq91FTiuj8QOzhnlDGR1l+KhxMjfyggPE9O1kx/9aUQj60H/OVHHVJtFa4ut5VP6d9YXbHka3tK1vmGdJvlVBy+YxloE0I6py9vk66ckaxNTcXbfoI=ff",
       "permanent": false
+    },
+    {
+      "source": "/wl-proxy",
+      "destination": "tg://proxy?server=swift-proxy.qwvexm.ru&port=443&secret=d816b0f4b81063a5d3a4daf1d2c61cf5",
+      "permanent": false
     }
   ]
 }
